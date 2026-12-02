@@ -2,9 +2,7 @@
   <img src="https://github.com/user-attachments/assets/5d93cbd1-2857-43ed-8377-1e34058903ce" width="100%" height="80%" alt="8Bit Pixel Spring">
 </p>
 
-<h3 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Jetbrain&weight=800&duration=3000&pause=500&color=8BE9FD&center=true&width=435&lines=Heyyoo%2C+I'm+Tsaqif+%F0%9F%91%8B" alt="Typing SVG" /></a></h3>
-
-Hi👋. I'm Tsaqif - a fullstack developer, graphic designer and Hasanuddin University. For now, i'm still learn about some technology, specifically Data Science and Machine Learning 
+Hi👋. I'm Tsaqif - a fullstack developer, graphic designer and Hasanuddin University student. For now, i'm still learn about some technology, specifically Data Science and Machine Learning 
 
 ## Connect With Me:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tsaaqifh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tsqf.h29@gmail.com) 
